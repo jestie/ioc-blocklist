@@ -837,3 +837,6 @@
 45.148.10.132    # 2026-12-01 | auto | AbuseIPDB 93% | Suricata: ET DROP Spamhaus DROP Listed Traffic Inbound group 8 | 20 blocks/24h | ports 80,45520
 103.126.150.169  # 2026-12-01 | auto | AbuseIPDB 83% | port 443
 103.152.106.218  # 2026-12-01 | auto | AbuseIPDB 82% | port 443
+35.210.250.71    # 2026-12-01 | auto | AbuseIPDB 100% | Suricata: ET CINS Active Threat Intelligence Poor Reputation IP group 47 | 6 blocks/24h | ports 58324,443
+35.206.169.137   # 2026-12-01 | auto | AbuseIPDB 100%
+62.3.58.172      # 2026-12-01 | auto | AbuseIPDB 100%

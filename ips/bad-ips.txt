@@ -851,3 +851,11 @@
 20.51.247.133    # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET CINS Active Threat Intelligence Poor Reputation IP group 30 | ports 443,50479
 45.194.92.52     # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET DROP Spamhaus DROP Listed Traffic Inbound group 9 | ports 80,47669
 199.165.159.25   # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET DROP Dshield Block Listed Source group 1 | 8 blocks/24h | ports 80,51053
+35.210.188.215   # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET CINS Active Threat Intelligence Poor Reputation IP group 52 | ports 80,55626
+80.94.92.69      # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET DROP Spamhaus DROP Listed Traffic Inbound group 12 | 5 blocks/24h | ports 443,53798
+45.140.222.175   # 2026-12-09 | auto | AbuseIPDB 100% | port 443
+103.105.127.209  # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET CINS Active Threat Intelligence Poor Reputation IP group 157 | 6 blocks/24h | port 443
+35.210.82.106    # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: HTTP Request line incomplete | port 443
+151.243.11.146   # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET DROP Dshield Block Listed Source group 1 | port 443
+35.210.114.22    # 2026-12-09 | auto | AbuseIPDB 100% | port 443
+34.78.221.76     # 2026-12-09 | auto | AbuseIPDB 100% | ports 80,443

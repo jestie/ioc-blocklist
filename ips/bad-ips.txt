@@ -840,3 +840,14 @@
 35.210.250.71    # 2026-12-01 | auto | AbuseIPDB 100% | Suricata: ET CINS Active Threat Intelligence Poor Reputation IP group 47 | 6 blocks/24h | ports 58324,443
 35.206.169.137   # 2026-12-01 | auto | AbuseIPDB 100%
 62.3.58.172      # 2026-12-01 | auto | AbuseIPDB 100%
+38.18.229.101    # 2026-12-09 | auto | AbuseIPDB 100% | ports 443,80
+35.206.134.181   # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: (http_inspect) BARE BYTE UNICODE ENCODING | 17 blocks/24h | ports 80,10842
+146.190.57.24    # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET SCAN Zmap User-Agent (Inbound) | 25 blocks/24h | ports 443,57926
+35.210.122.110   # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: (http_inspect) BARE BYTE UNICODE ENCODING | ports 80,21372
+20.106.59.227    # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET CINS Active Threat Intelligence Poor Reputation IP TCP group 23 | 12 blocks/24h | ports 80,55031
+20.83.162.23     # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET CINS Active Threat Intelligence Poor Reputation IP TCP group 34 | 12 blocks/24h | ports 443,43362
+66.132.159.118   # 2026-12-09 | auto | AbuseIPDB 100% | ports 80,443
+40.124.116.122   # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET CINS Active Threat Intelligence Poor Reputation IP group 60 | ports 443,59286
+20.51.247.133    # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET CINS Active Threat Intelligence Poor Reputation IP group 30 | ports 443,50479
+45.194.92.52     # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET DROP Spamhaus DROP Listed Traffic Inbound group 9 | ports 80,47669
+199.165.159.25   # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET DROP Dshield Block Listed Source group 1 | 8 blocks/24h | ports 80,51053

@@ -872,3 +872,21 @@
 151.243.11.174   # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET DROP Dshield Block Listed Source group 1 | port 80
 20.46.254.81     # 2026-12-09 | auto | AbuseIPDB 100% | port 443
 151.243.11.33    # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET DROP Dshield Block Listed Source group 1 | ports 443,80
+89.187.168.240   # 2026-12-09 | auto | AbuseIPDB 100% | ports 80,443
+195.96.139.242   # 2026-12-09 | auto | AbuseIPDB 100% | port 443
+43.114.188.239   # 2026-12-09 | auto | AbuseIPDB 100% | port 443
+35.210.223.144   # 2026-12-09 | auto | AbuseIPDB 100% | port 443
+43.134.38.171    # 2026-12-09 | auto | AbuseIPDB 100% | port 443
+170.106.197.109  # 2026-12-09 | auto | AbuseIPDB 100% | port 443
+43.158.91.71     # 2026-12-09 | auto | AbuseIPDB 100% | port 80
+49.51.171.164    # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: (http_inspect) BARE BYTE UNICODE ENCODING | port 80
+194.187.176.226  # 2026-12-09 | auto | AbuseIPDB 100% | port 443
+216.218.206.111  # 2026-12-09 | auto | AbuseIPDB 100% | port 80
+64.205.72.187    # 2026-12-09 | auto | AbuseIPDB 100% | port 80
+15.175.76.1      # 2026-12-09 | auto | AbuseIPDB 100%
+43.153.79.218    # 2026-12-09 | auto | AbuseIPDB 100% | port 80
+80.82.77.33      # 2026-12-09 | auto | AbuseIPDB 100% | Suricata: ET CINS Active Threat Intelligence Poor Reputation IP group 132 | ports 80,443
+43.134.163.229   # 2026-12-09 | auto | AbuseIPDB 100% | port 80
+20.98.138.75     # 2026-12-09 | auto | AbuseIPDB 100% | port 80
+185.191.171.17   # 2026-12-09 | auto | AbuseIPDB 100% | port 443
+172.202.106.156  # 2026-12-09 | auto | AbuseIPDB 100%

@@ -895,3 +895,52 @@
 74.82.47.19      # 2026-12-16 | auto | AbuseIPDB 100% | port 80
 64.205.72.135    # 2026-12-16 | auto | AbuseIPDB 100% | port 80
 35.210.123.150   # 2026-12-16 | auto | AbuseIPDB 100%
+77.91.71.34      # 2026-12-16 | auto | AbuseIPDB 100%
+207.189.27.47    # 2026-12-16 | auto | AbuseIPDB 100% | ports 80,443
+164.90.237.227   # 2026-12-16 | auto | AbuseIPDB 100% | Suricata: ET CINS Active Threat Intelligence Poor Reputation IP TCP group 225 | port 443
+85.90.246.159    # 2026-12-16 | auto | AbuseIPDB 100% | Suricata: ET CINS Active Threat Intelligence Poor Reputation IP TCP group 132 | 1 blocks/24h | port 443
+18.133.212.170   # 2026-12-16 | auto | AbuseIPDB 100% | port 443
+2.57.122.189     # 2026-12-16 | auto | AbuseIPDB 100% | Suricata: ET DROP Spamhaus DROP Listed Traffic Inbound group 1 | ports 80,443
+35.206.133.85    # 2026-12-16 | auto | AbuseIPDB 100% | port 443
+43.164.0.21      # 2026-12-16 | auto | AbuseIPDB 100%
+168.144.168.161  # 2026-12-16 | auto | AbuseIPDB 100%
+160.251.255.178  # 2026-12-16 | auto | AbuseIPDB 100% | port 443
+65.49.1.152      # 2026-12-16 | auto | AbuseIPDB 100% | port 443
+20.29.59.61      # 2026-12-16 | auto | AbuseIPDB 100% | port 80
+193.124.20.248   # 2026-12-16 | auto | AbuseIPDB 100% | port 80
+151.243.11.48    # 2026-12-16 | auto | AbuseIPDB 100% | port 443
+170.64.154.53    # 2026-12-16 | auto | AbuseIPDB 100% | port 443
+85.217.140.32    # 2026-12-16 | auto | AbuseIPDB 100%
+35.210.176.64    # 2026-12-16 | auto | AbuseIPDB 100% | port 80
+85.155.15.158    # 2026-12-16 | auto | AbuseIPDB 100% | port 443
+34.138.153.31    # 2026-12-16 | auto | AbuseIPDB 100% | port 443
+51.81.245.69     # 2026-12-16 | auto | AbuseIPDB 100% | ports 80,443
+138.197.185.214  # 2026-12-16 | auto | AbuseIPDB 100% | port 443
+152.42.218.225   # 2026-12-16 | auto | AbuseIPDB 100% | port 443
+123.253.33.99    # 2026-12-16 | auto | AbuseIPDB 100% | port 80
+193.24.211.47    # 2026-12-16 | auto | AbuseIPDB 100% | port 80
+64.62.197.205    # 2026-12-16 | auto | AbuseIPDB 100% | port 80
+45.156.128.122   # 2026-12-16 | auto | AbuseIPDB 100% | port 443
+34.23.81.215     # 2026-12-16 | auto | AbuseIPDB 100% | port 80
+35.210.203.197   # 2026-12-16 | auto | AbuseIPDB 100%
+107.150.111.35   # 2026-12-16 | auto | AbuseIPDB 100% | port 80
+66.132.186.220   # 2026-12-16 | auto | AbuseIPDB 100%
+20.118.241.250   # 2026-12-16 | auto | AbuseIPDB 100%
+162.62.213.187   # 2026-12-16 | auto | AbuseIPDB 100%
+66.132.186.240   # 2026-12-16 | auto | AbuseIPDB 100%
+20.83.44.198     # 2026-12-16 | auto | AbuseIPDB 100%
+146.88.240.106   # 2026-12-16 | auto | AbuseIPDB 100%
+151.243.11.27    # 2026-12-16 | auto | AbuseIPDB 100%
+172.206.227.239  # 2026-12-16 | auto | AbuseIPDB 100% | port 443
+77.90.185.5      # 2026-12-16 | auto | AbuseIPDB 100%
+172.233.219.44   # 2026-12-16 | auto | AbuseIPDB 100%
+193.24.211.251   # 2026-12-16 | auto | AbuseIPDB 100%
+217.177.146.27   # 2026-12-16 | auto | AbuseIPDB 100%
+80.76.42.121     # 2026-12-16 | auto | AbuseIPDB 100%
+134.33.67.228    # 2026-12-16 | auto | AbuseIPDB 100% | port 80
+64.62.197.14     # 2026-12-16 | auto | AbuseIPDB 100%
+13.127.185.146   # 2026-12-16 | auto | AbuseIPDB 100% | port 443
+45.33.83.115     # 2026-12-16 | auto | AbuseIPDB 100%
+136.108.65.232   # 2026-12-16 | auto | AbuseIPDB 100%
+35.229.75.254    # 2026-12-16 | auto | AbuseIPDB 100%
+216.218.206.110  # 2026-12-16 | auto | AbuseIPDB 100%

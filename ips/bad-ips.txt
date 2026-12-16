@@ -891,3 +891,7 @@
 185.191.171.17   # 2026-12-09 | auto | AbuseIPDB 100% | port 443
 172.202.106.156  # 2026-12-09 | auto | AbuseIPDB 100%
 20.122.49.182    # 2026-12-09 | auto | AbuseIPDB 100% | port 80
+35.206.130.190   # 2026-12-16 | auto | AbuseIPDB 100% | Suricata: ET CINS Active Threat Intelligence Poor Reputation IP TCP group 43 | port 443
+74.82.47.19      # 2026-12-16 | auto | AbuseIPDB 100% | port 80
+64.205.72.135    # 2026-12-16 | auto | AbuseIPDB 100% | port 80
+35.210.123.150   # 2026-12-16 | auto | AbuseIPDB 100%
